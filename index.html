@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio - Gabi </title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">Gabrielli F. dos Santos </h1>
+        <nav id="nav">
+            <button id="btn-mobile">Menu ☰</button>
+            <ul id="menu">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h2>Bem-vindo(a) ao meu portfólio! 🎀</h2>
+        <p>Estudante, programadora.</p>
+    </section>
+
+    <section id="sobre">
+        <h2>Sobre mim 👇</h2>
+        <p>Olá! Meu nome é Gabrielli e sou da Turma de Desenvolvimento de Sistemas no SENAI Mecatrônica,  
+        Tenho conhecimento em HTML, CSS e JavaScript, e estou sempre buscando evoluir e aprender novas tecnologias.</p>
+    </section>
+
+    <section id="projetos">
+        <h2>Projetos</h2>
+
+        <div class="grid">
+
+            <!-- Projeto 1 -->
+            <div class="card">
+                <img src="captura de tela.png" alt="Site My Melody">
+                <h3>Site Landing Page criado do zero por mim</h3>
+                <p>Landing page desenvolvida totalmente do zero com HTML e CSS.</p>
+            </div>
+
+            <!-- Projeto 2 -->
+            <div class="card">
+                <img src="/starbucks.png" alt="Projeto Starbucks">
+                <h3>Desenvolvimento de Landing Page do Starbucks</h3>
+                <p>Recriação da landing page do Starbucks utilizando HTML e CSS.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <form id="form-contato">
+            <input type="text" placeholder="Seu nome" required>
+            <input type="email" placeholder="Seu email" required>
+            <textarea placeholder="Sua mensagem" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+
+        <p id="msg-sucesso" class="hidden">Mensagem enviada com sucesso! ✔</p>
+    </section>
+
+    <button id="voltar-topo">↑</button>
+
+    <footer>
+        <p>— Desenvolvido por Gabrielli</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
